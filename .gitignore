@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env*
+!.env.example
+
+# Tests
+coverage/
+playwright-report/
+test-results/
+
+# Local
+.vercel/
+supabase/.temp/
+.DS_Store
+Thumbs.db
+*.log
